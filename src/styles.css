@@ -348,8 +348,8 @@ body {
   height: 8px;
 }
 
-/* Mobile sizing */
-@media(min-width:621px){
+/* Desktop and tablet sizing */
+@media (min-width: 621px) {
   .hero-stack {
     bottom: 125px;
     width: min(680px, 84%);
@@ -365,11 +365,22 @@ body {
   }
 }
 
+/* Mobile sizing */
+@media (max-width: 620px) {
   .activity-graph {
     height: 58px;
     grid-template-rows: repeat(7, 6px);
     gap: 2px;
   }
+
+  .activity-head b {
+    font-size: 9px;
+  }
+
+  .activity-head a {
+    font-size: 8px;
+  }
+}
 
   .activity-head b {
     font-size: 9px;
