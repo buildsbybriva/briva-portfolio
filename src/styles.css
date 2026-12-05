@@ -382,13 +382,7 @@ body {
   }
 }
 
-  .activity-head b {
-    font-size: 9px;
-  }
-
-  .activity-head a {
-    font-size: 8px;
-  }
+  
 
 :root {
   color-scheme: dark;
