@@ -68,7 +68,21 @@ body{background:#eff0f1;overscroll-behavior-x:none}
   .toolkit-section{padding:44px 0 54px}
   .about-footer{margin-top:0}
   .project-card,.toolkit-card,.glass-panel{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-  .cursor-glow{background:radial-gradient(220px circle at var(--pointer-x) var(--pointer-y),rgba(132,94,177,.09),transparent 70%);opacity:.45;animation:none}
+  .cursor-glow {
+  position: fixed;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(
+    circle,
+    rgba(121, 84, 183, 0.13) 0%,
+    rgba(216, 137, 72, 0.09) 35%,
+    transparent 70%
+  );
+  filter: blur(35px);
+  transform: translate(-50%, -50%);
 }
 @media(prefers-reduced-motion:reduce){.cursor-glow{animation:none}.engineering-letter,.engineering-blocks i{animation:none;opacity:1;transform:none}}
 .hero-copy:before{content:"";position:absolute;z-index:0;inset:-28px -34px;border-radius:48% 52% 45% 55% / 42% 46% 54% 58%;background:linear-gradient(135deg,rgba(255,255,255,.52),rgba(255,255,255,.23) 58%,rgba(244,237,249,.32));border:1px solid rgba(255,255,255,.7);box-shadow:0 20px 55px rgba(53,47,61,.055),inset 0 1px 0 rgba(255,255,255,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transform:rotate(-2deg)}
