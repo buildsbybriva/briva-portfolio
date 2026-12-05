@@ -130,7 +130,7 @@ function App() {
             <motion.div className="hero-social" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .62 }}><SocialLinks/><span className="social-caption">OPEN TO OPPORTUNITIES</span></motion.div>
           </div>
           <motion.div className="hero-portrait" initial={{ opacity: 0, x: 18, scale: .98 }} animate={{ opacity: 1, x: 0, scale: 1 }} transition={{ delay: .25, duration: .9 }}><div className="portrait-backplate"/><div className="portrait-ring ring-purple"/><div className="portrait-ring ring-orange"/><img src={profile.photo} alt="Portrait of Briva Puri"/></motion.div>
-          <div className="hero-stack glass-panel"><span className="stack-label">CORE STACK</span><div><b>Python</b><i/><b>FastAPI</b><i/><b>Java</b><i/><b>PostgreSQL</b><i/><b>Redis</b></div></div>
+          <div className="hero-stack glass-panel"><span className="stack-label">CORE STACK</span><div><b>Python</b><i/><b>FastAPI</b><i/><b>Java</b><i/><b>PostgreSQL</b><i/></div></div>
           <ActivityWidget/>
           <a className="hero-scroll" href="#builds"><span>SCROLL</span><ArrowDown size={15}/></a>
         </div>
