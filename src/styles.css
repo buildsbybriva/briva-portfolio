@@ -349,11 +349,21 @@ body {
 }
 
 /* Mobile sizing */
-@media (max-width: 620px) {
-  .activity-widget {
-    width: 100%;
-    padding: 15px 14px 12px;
+@media(min-width:621px){
+  .hero-stack {
+    bottom: 125px;
+    width: min(680px, 84%);
   }
+
+  .activity-widget {
+    bottom: 0;
+    width: min(1040px, calc(100% - 12px));
+  }
+
+  .hero-inner {
+    padding-bottom: 150px;
+  }
+}
 
   .activity-graph {
     height: 58px;
@@ -368,4 +378,7 @@ body {
   .activity-head a {
     font-size: 8px;
   }
+}
+:root {
+  color-scheme: dark;
 }
